@@ -1,471 +1,824 @@
-:root{
-    --mainColor:#4D13D1;
+:root {
+  --mainColor: #4d13d1;
 }
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 html {
-    font-size: 18px;
+  font-size: 18px;
 }
 body {
-    font-family: 'Inter', sans-serif;
+  font-family: "Inter", sans-serif;
 }
-header{
-    background-color: #FBF8F3;
-    .navbar{
-        .logo{
-            width: 30%;
-            p{
-                font-size: 1.2rem;
-                font-weight: 600;
-            }
-        }
-        .links{
-            a{
-                transition: transform 0.4s ease-in-out;
-                &:hover{
-                    transform: translateY(-4px);
-                    transition: 0.4s;
-                    color: var(--mainColor);
-                }
-            }
-        }
-        .sign{
-            .in{
-                a{
-                    font-weight: bold;
-                }
-            }
-            .btn{
-                a{
-                    background-color: var(--mainColor);
-                    font-weight: bold;
-                    transition: transform 0.4s ease-in-out;
-                }
-                &:hover{
-                    transform: translateY(-4px);
-                    transition: 0.4s;
-                }
-            }
-        }
-    }
-
-}
-.B-portfolio{
-    background-color: #FBF8F3;
-    width: 100%;
-    .portfolio{
-        width: 75%;
-        .text{
-            width: 50%;
-            .sign{
-                width: 50%;
-            }
-            h1{
-                font-size: 2.8rem;
-                font-weight: 700;
-            }
-            p{
-                font-size: 0.9rem;
-            }
-            .btns{
-                .bt{
-                    a{
-                        background-color: var(--mainColor);
-                        font-weight: 500;
-                        margin-right: 2rem;
-                        transition: transform 0.4s ease-in-out;
-                        &:hover{
-                            transform: translateY(-4px);
-                            transition: 0.4s;
-                        }
-                    }
-                }
-                .view{
-                    a{
-                        color: var(--mainColor);
-                        font-weight: 600;
-                    }
-                }
-            }
-            .Credit-free{
-                .Credit{
-                    align-items: center;
-                    .check{
-                        font-size: 1.3rem;
-                        color: rgb(114, 177, 127);
-                    }
-                }
-                .free{
-                    align-items: center;
-                    .check{
-                        font-size: 1.3rem;
-                        color: rgb(114, 177, 127);
-                    }
-                }
-            }
-        }
-        .photo{
-            width: 50%;
-            img{
-                width: 100%;
-            }
-        }
-    }
-}
-.why-fiber{
+header {
+  background-color: #fbf8f3;
+  .navbar {
     width: 75%;
-    .p-h{
-        p{
-            font-weight: 700;
+    .logo {
+      width: 30%;
+      p {
+        font-size: 1.2rem;
+        font-weight: 600;
+      }
+    }
+    .links {
+      a {
+        transition: transform 0.4s ease-in-out;
+        &:hover {
+          transform: translateY(-4px);
+          transition: 0.4s;
+          color: var(--mainColor);
+        }
+      }
+    }
+    .sign {
+      .in {
+        a {
+          font-weight: bold;
+        }
+      }
+      .btn {
+        a {
+          background-color: var(--mainColor);
+          font-weight: bold;
+          transition: transform 0.4s ease-in-out;
+        }
+        &:hover {
+          transform: translateY(-4px);
+          transition: 0.4s;
+        }
+      }
+    }
+  }
+}
+.B-portfolio {
+  background-color: #fbf8f3;
+  width: 100%;
+  .portfolio {
+    width: 75%;
+    .text {
+      width: 50%;
+      .sign {
+        width: 50%;
+      }
+      h1 {
+        font-size: 2.8rem;
+        font-weight: 700;
+      }
+      p {
+        font-size: 0.9rem;
+      }
+      .btns {
+        .bt {
+          a {
+            background-color: var(--mainColor);
+            font-weight: 500;
+            margin-right: 2rem;
+            transition: transform 0.4s ease-in-out;
+            &:hover {
+              transform: translateY(-4px);
+              transition: 0.4s;
+            }
+          }
+        }
+        .view {
+          a {
             color: var(--mainColor);
+            font-weight: 600;
+          }
         }
-        h2{
-            width: 50%;
-            font-weight: 700;
-            margin-bottom: 2.5rem;
+      }
+      .Credit-free {
+        .Credit {
+          align-items: center;
+          .check {
+            font-size: 1.3rem;
+            color: rgb(114, 177, 127);
+          }
         }
-        
+        .free {
+          align-items: center;
+          .check {
+            font-size: 1.3rem;
+            color: rgb(114, 177, 127);
+          }
+        }
+      }
     }
-    .cards1{
-        .card{
-            width: 32%;
-            border: none;
-            h5{
-                font-size: 1rem;
-                font-weight: 700;
-            }
-            p{
-                opacity: 0.7;
-                font-size: 1rem;
-            }
-            img{
-                width: 50px;
-            }
-        }
-        
-    }
-    .Diversify{
+    .photo {
+      width: 50%;
+      img {
         width: 100%;
-        background-color: var(--mainColor);
-        .text{
-             width: 50%;
-            h1{
-                font-size: 1.8rem;
-                font-weight:700;
-            }
-            a{
-                color: var(--mainColor);
-                font-weight:600;
-                transition: transform 0.4s ease-in-out;
-                &:hover{
-                    transform: translateY(-4px);
-                    transition: 0.4s;
-                }
-            }
-        }
-        .photo{
-            width: 50%;
-        }
+      }
     }
-    .cards2{
-        .card{
-            width: 32%;
-            p{
-                font-size: 0.86rem;
-            }
-            .title{
-                p1{
-                    font-size: 0.75rem;
-                    color: var(--mainColor);
-                    font-weight: 700;
-                }
-                p{
-                    font-size: 0.75rem;
-                }
-            }
-            a{
-                color: var(--mainColor);
-                font-weight: 700;
-                transition: transform 0.4s ease-in-out;
-                &:hover{
-                    transform: translateY(-4px);
-                    transition: 0.4s;
-                }
-            }
-
-        }
-    }
-
+  }
 }
-.B-finale{
-    background-color: #FBF8F3;
-    .finale{
-        width: 75%;
-        .fiber{
-            width: 35%;
-            .title{
-                p{
-                    font-size: 1.1rem;
-                    font-weight: 500;
-                }
-            }
-            p1{
-                font-size: 1rem;
-                
-            }
-            .p{
-                font-size: 0.9rem;
-                margin-bottom: 2rem;
-                
-            }
-
-        }
-        .Sitemap{
-            width: 10%;
-            ul{
-                li{
-                    font-size: 0.95rem;
-                    margin-bottom: 1rem;
-                    h3{
-                        font-size: 1.1rem;
-                        font-weight: 600;
-                    }
-
-                }
-            }
-        }
-        .Resources{
-            width: 10%;
-            ul{
-                li{
-                    font-size: 0.95rem;
-                    margin-bottom: 1rem;
-                    h3{
-                        font-size: 1.1rem;
-                        font-weight: 500;
-                    }
-
-                }
-            }
-        }
-        .Company{
-            width: 10%;
-            ul{
-                li{
-                    font-size: 0.95rem;
-                    margin-bottom: 1rem;
-                    h3{
-                        font-size: 1.1rem;
-                        font-weight: 500;
-                    }
-
-                }
-            }
-        }
-        .Portfolios{
-            width: 13%;
-            ul{
-                li{
-                    font-size: 0.95rem;
-                    margin-bottom: 1rem;
-                    h3{
-                        font-size: 1.1rem;
-                        font-weight: 500;
-                    }
-
-                }
-            }
-        }
-       
+.why-fiber {
+  width: 75%;
+  .p-h {
+    p {
+        margin-top: 1.5rem;
+      font-weight: 700;
+      color: var(--mainColor);
     }
+    h2 {
+      width: 50%;
+      font-weight: 700;
+      margin-bottom: 2.5rem;
+    }
+  }
+  .cards1 {
+    .card {
+      width: 32%;
+      border: none;
+      h5 {
+        font-size: 1rem;
+        font-weight: 700;
+      }
+      p {
+        opacity: 0.7;
+        font-size: 1rem;
+      }
+      img {
+        width: 50px;
+      }
+    }
+  }
+  .Diversify {
+    width: 100%;
+    background-color: var(--mainColor);
+    .text {
+      width: 50%;
+      h1 {
+        font-size: 1.8rem;
+        font-weight: 700;
+      }
+      a {
+        color: var(--mainColor);
+        font-weight: 600;
+        transition: transform 0.4s ease-in-out;
+        &:hover {
+          transform: translateY(-4px);
+          transition: 0.4s;
+        }
+      }
+    }
+    .photo {
+      width: 50%;
+    }
+  }
+  .cards2 {
+    .card {
+      width: 32%;
+      p {
+        font-size: 0.86rem;
+      }
+      .title {
+        p1 {
+          font-size: 0.75rem;
+          color: var(--mainColor);
+          font-weight: 700;
+        }
+        p {
+          font-size: 0.75rem;
+        }
+      }
+      a {
+        color: var(--mainColor);
+        font-weight: 700;
+        transition: transform 0.4s ease-in-out;
+        &:hover {
+          transform: translateY(-4px);
+          transition: 0.4s;
+        }
+      }
+    }
+  }
 }
-@media screen and (max-width:576px){
-    header{
-        width: 100%;
-        .navbar{
-            width: 75%;
-            .links{
-                display: none;
-            }
-            .sign{
-                .in{
-                    display: none;
-                }
-                .btn{
-                    display: none;
-                }
-            }
+.B-finale {
+  background-color: #fbf8f3;
+  .finale {
+    width: 75%;
+    .fiber {
+      width: 35%;
+      .title {
+        p {
+          font-size: 1.1rem;
+          font-weight: 500;
         }
+      }
+      p1 {
+        font-size: 1rem;
+      }
+      .p {
+        font-size: 0.9rem;
+        margin-bottom: 2rem;
+      }
     }
-    .B-portfolio{
-        width: 100%;
-        .portfolio{
-            display: flex;
-            flex-direction: column-reverse;
-            width: 75%;
-            .text{
-                width: 100%;
-                .rate{
-                    .stars{
-                        display: none;
-                    }
-                    p{
-                        display: none;
-                    }
-                }
-                h1{
-                    font-size: 3rem;
-                }
-                p{
-                    font-size: 0.9rem;
-                }
-                .btns{
-                    flex-direction: column;
-                    width: 100%;
-                    text-align: center;
-                    .bt{
-                        width: 100%;
-                        margin-bottom: 1.5rem;
-                        align-items: center;
-                        a{
-                            width: 100%;
-                        }
-                    }
-                }
-                .Credit-free{
-                    display: flex;
-                }
-            }
-            .photo{
-                width: 100%;
-                padding-bottom: 2.5rem;
-                img{
-                    width: 100%;
-                }
-            }
+    .Sitemap {
+      width: 10%;
+      ul {
+        li {
+          font-size: 0.95rem;
+          margin-bottom: 1rem;
+          h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+          }
         }
-    } 
-    .why-fiber{
+      }
+    }
+    .Resources {
+      width: 10%;
+      ul {
+        li {
+          font-size: 0.95rem;
+          margin-bottom: 1rem;
+          h3 {
+            font-size: 1.1rem;
+            font-weight: 500;
+          }
+        }
+      }
+    }
+    .Company {
+      width: 10%;
+      ul {
+        li {
+          font-size: 0.95rem;
+          margin-bottom: 1rem;
+          h3 {
+            font-size: 1.1rem;
+            font-weight: 500;
+          }
+        }
+      }
+    }
+    .Portfolios {
+      width: 13%;
+      ul {
+        li {
+          font-size: 0.95rem;
+          margin-bottom: 1rem;
+          h3 {
+            font-size: 1.1rem;
+            font-weight: 500;
+          }
+        }
+      }
+    }
+  }
+}
+@media screen and (max-width: 576px) {
+  header {
+    width: 100%;
+    .navbar {
+      width: 75%;
+      .links {
+        display: none;
+      }
+      .sign {
+        .in {
+          display: none;
+        }
+        .btn {
+          display: none;
+        }
+      }
+    }
+  }
+  .B-portfolio {
+    width: 100%;
+    .portfolio {
+      display: flex;
+      flex-direction: column-reverse;
+      width: 75%;
+      .text {
+        width: 100%;
+        .rate {
+          .stars {
+            display: none;
+          }
+          p {
+            display: none;
+          }
+        }
+        h1 {
+          font-size: 3rem;
+        }
+        p {
+          font-size: 0.9rem;
+        }
+        .btns {
+          flex-direction: column;
+          width: 100%;
+          text-align: center;
+          .bt {
+            width: 100%;
+            margin-bottom: 1.5rem;
+            align-items: center;
+            a {
+              width: 100%;
+            }
+          }
+        }
+        .Credit-free {
+          display: flex;
+        }
+      }
+      .photo {
+        width: 100%;
+        padding-bottom: 2.5rem;
+        img {
+          width: 100%;
+        }
+      }
+    }
+  }
+  .why-fiber {
+    width: 75%;
+    .p-h {
+      width: 100%;
+      h2 {
+        width: 100%;
+        margin-bottom: 3rem;
+        font-weight: bold;
+        font-size: 1.85rem;
+      }
+      p {
+        margin-bottom: 1rem;
+        padding-top: 4rem;
+      }
+    }
+    .cards1 {
+      width: 100%;
+      flex-wrap: wrap;
+      .card {
+        width: 100%;
+        p {
+          font-size: 1rem;
+          margin-bottom: 2rem;
+        }
+        h5 {
+          margin: 0.5rem 0rem;
+        }
+      }
+    }
+    .Diversify {
+      display: flex;
+      flex-direction: column;
+      .text {
+        width: 100%;
+        padding: 0.3rem;
+        a {
+          width: 100%;
+          align-items: center;
+          margin-bottom: 1.5rem;
+        }
+      }
+      .photo {
+        width: 100%;
+        padding: 0.5rem;
+        padding-bottom: 0rem;
+      }
+    }
+    .cards2 {
+      width: 100%;
+      flex-wrap: wrap;
+      .card {
+        width: 100%;
+        margin-bottom: 0.7rem;
+        .head {
+          margin-bottom: 0.5rem;
+          .title {
+            p {
+              font-size: 1rem;
+              margin-bottom: 0;
+            }
+            p1 {
+              font-size: 1rem;
+            }
+          }
+        }
+        p {
+          font-size: 1.05rem;
+        }
+      }
+    }
+  }
+  .B-finale {
+    width: 100%;
+    .finale {
+      width: 75%;
+      display: flex;
+      gap: 1rem;
+      flex-direction: column;
+      .fiber {
+        width: 100%;
+      }
+      .Sitemap {
+        width: 100%;
+        ul {
+          li {
+            margin-bottom: 0.5rem;
+          }
+        }
+      }
+      .Resources {
+        width: 100%;
+        ul {
+          li {
+            margin-bottom: 0.5rem;
+          }
+        }
+      }
+      .Company {
+        width: 100%;
+        ul {
+          li {
+            margin-bottom: 0.5rem;
+          }
+        }
+      }
+      .Portfolios {
+        width: 100%;
+        ul {
+          li {
+            margin-bottom: 0.5rem;
+          }
+        }
+      }
+    }
+  }
+}
+@media screen and (min-width: 577px) and (max-width: 768px) {
+  header {
+    width: 100%;
+    .navbar {
+      width: 85%;
+      gap: 1.5rem;
+      .logo {
+        width: 15%;
+      }
+      .links {
         width: 75%;
-        .p-h{
-            width: 100%;
-            h2{
-                width: 100%;
-                margin-bottom: 3rem;
-                font-weight:bold;
-                font-size: 1.85rem;
-            }
-            p{
-                margin-bottom: 1rem;
-                padding-top: 4rem;
-            }
+        a {
+          font-size: 15px;
         }
-        .cards1{
-            width: 100%;
-            flex-wrap: wrap;
-            .card{
-                width: 100%;
-                p{
-                    font-size: 1rem;
-                    margin-bottom: 2rem;
-                }
-                h5{
-                    margin: 0.5rem 0rem;
-                }
-            }
+      }
+      .sign {
+        .in {
+          display: none;
         }
-        .Diversify{
-            display: flex;
-            flex-direction: column;
-            .text{
-                width: 100%;
-                padding: 0.3rem;
-                a{
-                    width: 100%;
-                    align-items: center;
-                    margin-bottom: 1.5rem;
-                }
-            }
-            .photo{
-                width: 100%;
-                padding: 0.5rem;
-                padding-bottom: 0rem;
-            }
+        .btn {
+          display: none;
         }
-        .cards2{
-            width: 100%;
-            flex-wrap: wrap;
-            .card{
-                width: 100%;
-                margin-bottom: 0.7rem;
-                .head{
-                    margin-bottom: 0.5rem;
-                    .title{
-                        p{
-                            font-size: 1rem;
-                            margin-bottom: 0;
-                        }
-                        p1{
-                            font-size: 1rem;
-                            
-                        }
-                    }
-                }
-                p{
-                    font-size: 1.05rem;
-                }
-               
-            }
-        }
+      }
     }
-    .B-finale{
+  }
+  .B-portfolio {
+    width: 100%;
+    .portfolio {
+      display: flex;
+      flex-direction: column-reverse;
+      width: 90%;
+      .text {
         width: 100%;
-        .finale{
-            width: 75%;
-            display: flex;
-            gap: 1rem;
-            flex-direction: column;
-            .fiber{
-                width: 100%;
-                
-            }
-            .Sitemap{
-                width: 100%;
-                ul{
-                    li{
-                        margin-bottom: 0.5rem;
-                    }
-                }
-            }
-            .Resources{
-                width: 100%;
-                ul{
-                    li{
-                        margin-bottom: 0.5rem;
-                    }
-                }
-
-            }
-            .Company{
-                width: 100%;
-                ul{
-                    li{
-                        margin-bottom: 0.5rem;
-                    }
-                }
-
-            }
-            .Portfolios{
-                width: 100%;
-                ul{
-                    li{
-                        margin-bottom: 0.5rem;
-                    }
-                }
-            }
+        .rate {
+          .stars {
+            display: none;
+          }
+          p {
+            display: none;
+          }
         }
+        h1 {
+          font-size: 2rem;
+        }
+        p {
+          font-size: 0.9rem;
+        }
+        .btns {
+          flex-direction: column;
+          width: 100%;
+          text-align: center;
+          .bt {
+            width: 100%;
+            margin-bottom: 1.5rem;
+            align-items: center;
+            a {
+              width: 100%;
+            }
+          }
+        }
+        .Credit-free {
+          display: flex;
+        }
+      }
+      .photo {
+        width: 100%;
+        padding-bottom: 2rem;
+        img {
+          width: 100%;
+        }
+      }
     }
+  }
+  .why-fiber {
+    width: 90%;
+    .p-h {
+      width: 100%;
+      h2 {
+        width: 100%;
+        margin-bottom: 2rem;
+        font-weight: bold;
+        font-size: 1.7rem;
+      }
+      p {
+        margin-bottom: 1rem;
+        padding-top: 2rem;
+      }
+    }
+    .cards1 {
+      flex-wrap: wrap;
+      .card {
+        width: 49%;
+        p {
+          font-size: 0.9rem;
+          margin-bottom: 2rem;
+        }
+        h5 {
+          margin: 0.5rem 0rem;
+        }
+      }
+    }
+    .Diversify {
+      display: flex;
+      flex-direction: column;
+      .text {
+        width: 100%;
+        padding: 0.3rem;
+        a {
+          width: 100%;
+          align-items: center;
+          margin-bottom: 1.5rem;
+        }
+      }
+      .photo {
+        width: 100%;
+        padding: 0.5rem;
+        padding-bottom: 0rem;
+      }
+    }
+    .cards2 {
+      width: 100%;
+      flex-wrap: wrap;
+      .card {
+        width: 49%;
+        margin-bottom: 0.7rem;
+        .head {
+          margin-bottom: 0.5rem;
+          .title {
+            p {
+              font-size: 1rem;
+              margin-bottom: 0;
+            }
+            p1 {
+              font-size: 1rem;
+            }
+          }
+        }
+        p {
+          font-size: 1.05rem;
+        }
+      }
+    }
+  }
+  .B-finale {
+    width: 100%;
+    .finale {
+      width: 90%;
+      display: flex;
+      gap: 1rem;
+      flex-direction: column;
+      .fiber {
+        width: 100%;
+      }
+      .Sitemap {
+        width: 100%;
+        ul {
+          li {
+            margin-bottom: 0.5rem;
+          }
+        }
+      }
+      .Resources {
+        width: 100%;
+        ul {
+          li {
+            margin-bottom: 0.5rem;
+          }
+        }
+      }
+      .Company {
+        width: 100%;
+        ul {
+          li {
+            margin-bottom: 0.5rem;
+          }
+        }
+      }
+      .Portfolios {
+        width: 100%;
+        ul {
+          li {
+            margin-bottom: 0.5rem;
+          }
+        }
+      }
+    }
+  }
+}
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+  header {
+    width: 100%;
+    margin: auto;
+    .navbar {
+      width: 90%;
+      .logo {
+        width: 10%;
+        p {
+          font-size: 1.1rem;
+          font-weight: 600;
+          width: 100%;
+        }
+      }
+      .links {
+        width: 45%;
+        a {
+          font-size: 16px;
+        }
+      }
+      .sign {
+        width: 30%;
+        .in {
+          a {
+            font-size: 16px;
+          }
+        }
+        .btn {
+          a {
+            font-size: 16px;
+          }
+        }
+      }
+    }
+  }
+  .B-portfolio {
+    background-color: #fbf8f3;
+    width: 100%;
+    .portfolio {
+      width: 90%;
+      .text {
+        width: 50%;
+        .sign {
+          width: 50%;
+        }
+        h1 {
+          font-size: 2rem;
+          font-weight: 600;
+        }
+        p {
+          font-size: 0.9rem;
+        }
+        .btns {
+          .bt {
+            a {
+              margin-right: 1.5rem;
+              font-size: 16px;
+            }
+          }
+          .view {
+            a {
+              font-size: 16px;
+            }
+          }
+        }
+        .Credit-free {
+          .Credit {
+            .check {
+              font-size: 1rem;
+            }
+          }
+          .free {
+            .check {
+              font-size: 1rem;
+            }
+          }
+        }
+      }
+      .photo {
+        width: 60%;
+        img {
+          width: 100%;
+        }
+      }
+    }
+  }
+  .why-fiber {
+    width: 90%;
+    .p-h {
+      p {
+        margin-top: 1rem;
+      }
+    }
+    .cards1 {
+      .card {
+        width: 31%;
+        p {
+          font-size: 0.8rem;
+        }
+      }
+    }
+    .Diversify {
+      width: 100%;
+      background-color: var(--mainColor);
+      .text {
+        width: 50%;
+        h1 {
+          font-size: 1.6rem;
+        }
+      }
+    }
+  }
+  .B-finale {
+    .finale {
+      width: 90%;
+      .fiber {
+        .title {
+          p {
+            font-size: 1rem;
+            font-weight: 500;
+          }
+        }
+        p1 {
+          font-size: 0.8rem;
+        }
+        .p {
+          font-size: 0.85rem;
+          margin-bottom: 2rem;
+        }
+      }
+      .Sitemap {
+        ul {
+          li {
+            font-size: 0.8rem;
+            margin-bottom: 0.7rem;
+            h3 {
+              font-size: 0.9rem;
+              font-weight: 500;
+            }
+          }
+        }
+      }
+      .Resources {
+        ul {
+          li {
+            font-size: 0.8rem;
+            margin-bottom: 0.7rem;
+            h3 {
+              font-size: 0.9rem;
+              font-weight: 500;
+            }
+          }
+        }
+      }
+      .Company {
+        ul {
+          li {
+            font-size: 0.8rem;
+            margin-bottom: 0.7rem;
+            h3 {
+              font-size: 0.9rem;
+              font-weight: 500;
+            }
+          }
+        }
+      }
+      .Portfolios {
+        ul {
+          li {
+            font-size: 0.8rem;
+            margin-bottom: 0.7rem;
+            h3 {
+              font-size: 0.9rem;
+              font-weight: 500;
+            }
+          }
+        }
+      }
+    }
+  }
 }
