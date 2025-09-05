@@ -1,0 +1,103 @@
+:root{
+    --mainColor:#4D13D1;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+html {
+    font-size: 18px;
+}
+body {
+    font-family: 'Inter', sans-serif;
+}
+.all{
+    .left{
+        width: 50%;
+        .fiber{
+            .title{
+                p{
+                    font-size: 1rem;
+                    font-weight: 700;
+                }
+                h2{
+                    font-size: 2rem;
+                    font-weight: 700;
+                }
+            }
+            form{
+                label{
+                    font-weight: 700;
+                }
+                input{
+                   border: 0.0625rem solid #dadada;
+                }
+            }
+            .check{
+                align-items: flex-start;
+                margin-bottom: 1rem;
+                .par{
+                    p{
+                        a{
+                            font-weight: 700;
+                            color: var(--mainColor);
+                        }
+                    }
+                }
+            }
+            .creat{
+                a{
+                    background-color: var(--mainColor);
+                    font-weight: 600;
+                    transition: transform 0.4s ease-in-out;
+                    &:hover{
+                        transform: translateY(-4px);
+                        transition: 0.4s;
+                    }
+                }
+                p{
+                    span{
+                        color: var(--mainColor);
+                    }
+                }
+            }
+        }
+    }
+    .right{
+        background-color: var(--mainColor);
+        .Unparalleled{
+            h2{
+                font-weight: 700;
+            }
+        }
+    }
+}
+@media screen and (max-width:576px){
+    .all{
+        flex: none;
+        width: 100%;
+        .left{
+            width: 100%;
+            .fiber{
+                .title{
+                    p{
+                        display: none;
+                    }
+                    h2{
+                        width: 100%;
+                        font-size: 1.8rem;
+                        margin-top: 1rem;
+                    }
+                }
+                .check{
+                    margin-bottom: 0;
+                }
+            }
+        }
+        .right{
+            display: none;
+        }
+    }
+}
