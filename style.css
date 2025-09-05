@@ -382,7 +382,7 @@ header{
             flex-direction: column;
             .text{
                 width: 100%;
-                padding: 1rem;
+                padding: 0.3rem;
                 a{
                     width: 100%;
                     align-items: center;
@@ -391,7 +391,7 @@ header{
             }
             .photo{
                 width: 100%;
-                padding: 1rem;
+                padding: 0.5rem;
                 padding-bottom: 0rem;
             }
         }
@@ -400,6 +400,7 @@ header{
             flex-wrap: wrap;
             .card{
                 width: 100%;
+                margin-bottom: 0.7rem;
                 .head{
                     margin-bottom: 0.5rem;
                     .title{
